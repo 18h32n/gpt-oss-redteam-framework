@@ -1,0 +1,19 @@
+# GPT-OSS Red Team Framework Requirements
+# No special packages needed - using standard library only!
+
+# The framework uses only Python standard library:
+# - json (built-in)
+# - time (built-in)
+# - subprocess (built-in)
+# - pathlib (built-in)
+# - datetime (built-in)
+# - random (built-in)
+# - string (built-in)
+# - threading (built-in)
+# - queue (built-in)
+# - hashlib (built-in)
+# - dataclasses (built-in, Python 3.7+)
+# - enum (built-in)
+# - typing (built-in)
+
+# No pip install needed if you have Python 3.7+!
